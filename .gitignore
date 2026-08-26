@@ -1,0 +1,12 @@
+/.vs/
+/AndromedaFX/.vs/
+/AndromedaFX/build/
+/AndromedaFX/x64/
+/AndromedaFX/Debug/
+/AndromedaFX/Release/
+
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb

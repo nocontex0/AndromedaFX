@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{30966A5E-D640-4CFB-AE25-AD1055A955BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Memory">
+      <UniqueIdentifier>{AB123E1E-EAD4-40A4-AC73-1A6DD35EB0D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Streaming">
+      <UniqueIdentifier>{D8032B1C-C8A7-4981-BBDD-067068872E37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Placement">
+      <UniqueIdentifier>{D369E9C0-505E-47D1-9028-954691FBC7AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Budget">
+      <UniqueIdentifier>{029298ED-119C-41DB-88EC-0AA930CF7B46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Runtime">
+      <UniqueIdentifier>{CDB2C6E9-B209-446C-A375-3C0B0E141C92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Includes">
+      <UniqueIdentifier>{2E823386-01BD-40BF-9D0D-2ACFC00FC4D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party">
+      <UniqueIdentifier>{BFD33A64-CA9F-4C3F-8A90-618A37B04319}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\core\Console.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Logger.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Paths.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\UpdateService.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\memory\PatternScanner.cpp">
+      <Filter>Core\Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\streaming\ResourceAudit.cpp">
+      <Filter>Streaming</Filter>
+    </ClCompile>
+    <ClCompile Include="src\streaming\OverrideService.cpp">
+      <Filter>Streaming</Filter>
+    </ClCompile>
+    <ClCompile Include="src\placement\PlacementService.cpp">
+      <Filter>Placement</Filter>
+    </ClCompile>
+    <ClCompile Include="src\budget\TextureBudget.cpp">
+      <Filter>Budget</Filter>
+    </ClCompile>
+    <ClCompile Include="src\runtime\PluginRuntime.cpp">
+      <Filter>Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\buffer.c">
+      <Filter>Third Party</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\hook.c">
+      <Filter>Third Party</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\trampoline.c">
+      <Filter>Third Party</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\hde\hde64.c">
+      <Filter>Third Party</Filter>
+    </ClCompile>
+    <ClCompile Include="src\dllmain.cpp">
+      <Filter>Runtime</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\includes\Includes.h">
+      <Filter>Includes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\includes\Settings.h">
+      <Filter>Includes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\includes\Signatures.h">
+      <Filter>Includes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Console.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Logger.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Paths.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\UpdateService.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\memory\PatternScanner.h">
+      <Filter>Core\Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="src\streaming\ResourceAudit.h">
+      <Filter>Streaming</Filter>
+    </ClInclude>
+    <ClInclude Include="src\streaming\OverrideService.h">
+      <Filter>Streaming</Filter>
+    </ClInclude>
+    <ClInclude Include="src\placement\PlacementService.h">
+      <Filter>Placement</Filter>
+    </ClInclude>
+    <ClInclude Include="src\budget\TextureBudget.h">
+      <Filter>Budget</Filter>
+    </ClInclude>
+    <ClInclude Include="src\runtime\PluginRuntime.h">
+      <Filter>Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\minhook\include\MinHook.h">
+      <Filter>Third Party</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="AndromedaFX.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FiveM.Builds.rc2" />
+  </ItemGroup>
+</Project>

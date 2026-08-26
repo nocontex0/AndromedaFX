@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AndromedaFX/AndromedaFX.vcxproj" Id="00e376a6-d098-400b-b255-eefb46bf5117" />
+</Solution>
